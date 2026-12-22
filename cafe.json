@@ -1,0 +1,47 @@
+{
+  "fictional": true,
+  "name": "Зерно і Ко",
+  "city": "Харків",
+  "hours": "щодня 08:00–21:00",
+  "address": null,
+  "phone": null,
+  "website": null,
+  "holiday_hours": null,
+  "attributes": {
+    "wifi": true,
+    "takeaway": true,
+    "terrace": null
+  },
+  "menu": [
+    {
+      "name": "Еспресо",
+      "price_uah": 45
+    },
+    {
+      "name": "Капучино",
+      "price_uah": 65
+    },
+    {
+      "name": "Лате",
+      "price_uah": 75
+    },
+    {
+      "name": "Гарбузовий раф",
+      "price_uah": 95
+    },
+    {
+      "name": "Круасан",
+      "price_uah": 60
+    },
+    {
+      "name": "Чай",
+      "price_uah": 50
+    }
+  ],
+  "activities": [
+    "coffee",
+    "drinks",
+    "pastries"
+  ],
+  "category_status": "unverified candidates"
+}
